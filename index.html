@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowMind AI — Your Second Brain for Work</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-icon">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#7C6FFF" stroke-width="2"/><path d="M7 11 C7 8.5 9 7 11 7 C13 7 15 8.5 15 11 C15 13.5 13 15 11 15" stroke="#7C6FFF" stroke-width="1.8" stroke-linecap="round"/><circle cx="11" cy="11" r="2" fill="#7C6FFF"/></svg>
+      </div>
+      <span>FlowMind AI</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#dashboard">Dashboard</a></li>
+    </ul>
+    <a href="#demo" class="btn btn-nav">Try Demo</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="#demo">Demo</a>
+    <a href="#dashboard">Dashboard</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <canvas id="neural-canvas"></canvas>
+  </div>
+  <div class="container">
+    <div class="badge">🏆 OSC AI Build 1.0 · Future of Productivity</div>
+    <h1 class="hero-title">Your Second Brain<br/><span class="gradient-text">for Work.</span></h1>
+    <p class="hero-sub">An AI copilot that watches your screen, learns your workflow, and auto-suggests the next task — before you even think of it.</p>
+    <div class="hero-actions">
+      <a href="#demo" class="btn btn-primary">See Live Demo</a>
+      <a href="#how" class="btn btn-ghost">How it works ↓</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">40%</span>
+        <span class="stat-label">Productive time lost to context switching</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">2.5h</span>
+        <span class="stat-label">Wasted daily on repetitive tasks</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">73%</span>
+        <span class="stat-label">Workers overwhelmed by digital tools</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section" id="problem">
+  <div class="container">
+    <div class="section-label">The Problem</div>
+    <h2 class="section-title">Modern work is <span class="gradient-text">broken.</span></h2>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="problem-icon">🔀</div>
+        <h3>No tool learns HOW you work</h3>
+        <p>Every app treats you like a stranger. You repeat yourself endlessly. Nothing adapts to your actual patterns.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">🧠</div>
+        <h3>You decide every next step manually</h3>
+        <p>Mental energy drained by micro-decisions. What's next? Which tab? Which app? You're the OS for your own brain.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">⚙️</div>
+        <h3>Automations need coding</h3>
+        <p>Zapier, Make, scripts — all require setup time most people don't have. The tools meant to save time waste it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="section section-dark" id="solution">
+  <div class="container">
+    <div class="section-label light">The Solution</div>
+    <h2 class="section-title light">FlowMind AI — <span class="gradient-text">Observe. Learn. Assist.</span></h2>
+    <p class="section-sub light">A lightweight AI agent that lives on your desktop, learns your unique work patterns, and becomes a real-time productivity copilot.</p>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <div class="step-num">01</div>
+        <div class="step-icon">👁️</div>
+        <h3>OBSERVE</h3>
+        <p>Watches your screen activity locally — apps, tabs, tasks — with your permission. Nothing leaves your machine.</p>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="step-num">02</div>
+        <div class="step-icon">📊</div>
+        <h3>LEARN</h3>
+        <p>Builds your personal task graph — detects patterns within days of use. Understands your actual workflow.</p>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="step-num">03</div>
+        <div class="step-icon">⚡</div>
+        <h3>ASSIST</h3>
+        <p>Suggests next actions, builds macros, protects focus time automatically. Works before you ask.</p>
+      </div>
+    </div>
+    <div class="privacy-badge">🔒 Privacy-first: all processing happens locally. No data leaves your machine without consent.</div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-label">Features</div>
+    <h2 class="section-title">Everything you need to<br/><span class="gradient-text">work 10× smarter.</span></h2>
+    <p class="section-sub" style="color:var(--text-muted);font-size:14px;margin-bottom:32px;">👆 Click any feature to see it in action</p>
+    <div class="features-grid">
+
+      <div class="feature-card clickable" onclick="openFeature('observer')">
+        <div class="feat-icon purple">👁️</div>
+        <h3>Screen Observer</h3>
+        <p>Captures app context & activity locally every few seconds. Lightweight, private, always on.</p>
+        <div class="card-cta">Explore feature →</div>
+      </div>
+
+      <div class="feature-card clickable" onclick="openFeature('pattern')">
+        <div class="feat-icon blue">🧩</div>
+        <h3>Pattern Engine</h3>
+        <p>Learns your workflow & builds a personal task graph that gets smarter the more you use it.</p>
+        <div class="card-cta">Explore feature →</div>
+      </div>
+
+      <div class="feature-card feature-card-highlight clickable" onclick="openFeature('suggestions')">
+        <div class="feat-icon gold">💡</div>
+        <h3>Smart Suggestions</h3>
+        <p>Floating AI overlay for next-task nudges & shortcuts. Surfaces what you need before you search.</p>
+        <div class="card-cta">Explore feature →</div>
+      </div>
+
+      <div class="feature-card clickable" onclick="openFeature('automation')">
+        <div class="feat-icon green">⚙️</div>
+        <h3>Automation Runner</h3>
+        <p>One-click macros from repeated action sequences. Your repetitive work, automated in seconds.</p>
+        <div class="card-cta">Explore feature →</div>
+      </div>
+
+      <div class="feature-card clickable" onclick="openFeature('focus')">
+        <div class="feat-icon red">🛡️</div>
+        <h3>Focus Shield</h3>
+        <p>Auto-blocks distractions during deep work sessions. Detects your flow state and protects it.</p>
+        <div class="card-cta">Explore feature →</div>
+      </div>
+
+      <div class="feature-card clickable" onclick="openFeature('dashboard')">
+        <div class="feat-icon teal">📈</div>
+        <h3>Flow Dashboard</h3>
+        <p>Daily insights: flow score, time saved, task trends. Know exactly where your time goes.</p>
+        <div class="card-cta">Explore feature →</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeFeature()">
+  <div class="modal-box" id="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeFeature()">✕</button>
+    <div class="modal-icon" id="modal-icon"></div>
+    <h2 class="modal-title" id="modal-title"></h2>
+    <p class="modal-desc" id="modal-desc"></p>
+    <div class="modal-demo" id="modal-demo"></div>
+    <div class="modal-stats" id="modal-stats"></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="section section-alt" id="how">
+  <div class="container">
+    <div class="section-label">Architecture</div>
+    <h2 class="section-title">Simple architecture.<br/><span class="gradient-text">Powerful results.</span></h2>
+    <div class="arch-diagram">
+      <div class="arch-layer layer-1">
+        <div class="arch-title">Desktop Layer</div>
+        <div class="arch-items">
+          <span>Screen</span><span>Keystrokes</span><span>App context</span><span>Clipboard</span>
+        </div>
+      </div>
+      <div class="arch-arrow">↓</div>
+      <div class="arch-layer layer-2">
+        <div class="arch-title">Screen Observer Agent</div>
+        <div class="arch-sub">Lightweight local process — Electron / Tauri</div>
+      </div>
+      <div class="arch-arrow">↓</div>
+      <div class="arch-layer layer-3">
+        <div class="arch-title">AI Pattern Engine</div>
+        <div class="arch-sub">Claude API + local SQLite task graph</div>
+      </div>
+      <div class="arch-arrow">↓</div>
+      <div class="arch-layer layer-4">
+        <div class="arch-title">Output Modules</div>
+        <div class="arch-items">
+          <span>Suggestions</span><span>Automations</span><span>Focus Shield</span>
+        </div>
+      </div>
+      <div class="arch-arrow">↓</div>
+      <div class="arch-layer layer-5">
+        <div class="arch-title">Integrations</div>
+        <div class="arch-items">
+          <span>Notion</span><span>Slack</span><span>GitHub</span><span>Google Workspace</span><span>VS Code</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="section" id="tech">
+  <div class="container">
+    <div class="section-label">Tech Stack</div>
+    <h2 class="section-title">Built with <span class="gradient-text">modern, scalable</span> technologies.</h2>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-icon">🖥️</div>
+        <div class="tech-name">Electron.js / Tauri</div>
+        <div class="tech-role">Desktop Agent</div>
+        <div class="tech-desc">Cross-platform app wrapper</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">📸</div>
+        <div class="tech-name">Accessibility APIs</div>
+        <div class="tech-role">Screen Capture</div>
+        <div class="tech-desc">macOS & Windows, OS-level, private</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🤖</div>
+        <div class="tech-name">Claude API</div>
+        <div class="tech-role">AI Engine</div>
+        <div class="tech-desc">Pattern analysis & suggestion generation</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🗄️</div>
+        <div class="tech-name">Python + SQLite</div>
+        <div class="tech-role">Local Storage</div>
+        <div class="tech-desc">Task graph & pattern database</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">⚛️</div>
+        <div class="tech-name">React + Tailwind</div>
+        <div class="tech-role">Frontend</div>
+        <div class="tech-desc">Dashboard & overlay UI</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🔗</div>
+        <div class="tech-name">REST APIs</div>
+        <div class="tech-role">Integrations</div>
+        <div class="tech-desc">Notion, Slack, GitHub, Google Workspace</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE DEMO -->
+<section class="section section-dark" id="demo">
+  <div class="container">
+    <div class="section-label light">Live Demo</div>
+    <h2 class="section-title light">Ask FlowMind AI <span class="gradient-text">anything.</span></h2>
+    <p class="section-sub light">Powered by Claude API. Try asking about your productivity, workflows, or task suggestions.</p>
+    <div class="demo-container">
+      <div class="demo-header">
+        <div class="demo-dot red-dot"></div>
+        <div class="demo-dot yellow-dot"></div>
+        <div class="demo-dot green-dot"></div>
+        <span class="demo-title">FlowMind AI — Copilot</span>
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="msg msg-ai">
+          <div class="msg-avatar">🧠</div>
+          <div class="msg-bubble">
+            Hello! I'm FlowMind AI, your productivity copilot. I've been observing your workflow and I'm ready to help. Ask me anything about your productivity, suggest automations, or let me analyze your work patterns!
+          </div>
+        </div>
+      </div>
+      <div class="chat-suggestions">
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">What should I work on next?</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Analyze my productivity patterns</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">Create a daily standup from my activity</button>
+        <button class="suggestion-chip" onclick="sendSuggestion(this)">How can I reduce context switching?</button>
+      </div>
+      <div class="chat-input-row">
+        <input type="text" id="chat-input" class="chat-input" placeholder="Ask FlowMind AI..." />
+        <button class="chat-send" id="chat-send" onclick="sendMessage()">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 10L18 2L14 10L18 18L2 10Z" fill="white"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD PREVIEW -->
+<section class="section" id="dashboard">
+  <div class="container">
+    <div class="section-label">Flow Dashboard</div>
+    <h2 class="section-title">Your productivity,<br/><span class="gradient-text">visualized.</span></h2>
+    <div class="dashboard-preview">
+      <div class="dash-header">
+        <div class="dash-logo">
+          <svg width="18" height="18" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#7C6FFF" stroke-width="2"/><circle cx="11" cy="11" r="2" fill="#7C6FFF"/></svg>
+          FlowMind AI
+        </div>
+        <div class="dash-date">Today · June 11, 2026</div>
+      </div>
+      <div class="dash-grid">
+        <div class="dash-card dash-score">
+          <div class="dash-card-label">Flow Score</div>
+          <div class="flow-score-ring">
+            <svg viewBox="0 0 100 100" class="ring-svg">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="#1e1e2e" stroke-width="10"/>
+              <circle cx="50" cy="50" r="42" fill="none" stroke="#7C6FFF" stroke-width="10"
+                stroke-dasharray="220 264" stroke-linecap="round"
+                transform="rotate(-90 50 50)"/>
+            </svg>
+            <div class="ring-label">83<span>/ 100</span></div>
+          </div>
+          <div class="dash-card-sub">↑ 12 pts from yesterday</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-label">Time Saved Today</div>
+          <div class="dash-big-num">2.4<span>hrs</span></div>
+          <div class="dash-card-sub">Through 7 automations</div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-label">Deep Work</div>
+          <div class="dash-big-num">3.1<span>hrs</span></div>
+          <div class="dash-card-sub">Focus Shield active × 4</div>
+        </div>
+        <div class="dash-card dash-wide">
+          <div class="dash-card-label">App Activity Today</div>
+          <div class="activity-bars" id="activity-bars"></div>
+        </div>
+        <div class="dash-card dash-suggestions">
+          <div class="dash-card-label">AI Suggestions</div>
+          <div class="suggestions-list">
+            <div class="sug-item">
+              <div class="sug-dot purple"></div>
+              <span>You usually review PRs after standup — open GitHub?</span>
+            </div>
+            <div class="sug-item">
+              <div class="sug-dot green"></div>
+              <span>Detected focus window — blocking notifications for 45min</span>
+            </div>
+            <div class="sug-item">
+              <div class="sug-dot yellow"></div>
+              <span>Standup draft ready from today's Git commits</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MVP PLAN -->
+<section class="section section-alt" id="mvp">
+  <div class="container">
+    <div class="section-label">MVP Plan</div>
+    <h2 class="section-title">Hackathon <span class="gradient-text">deliverables.</span></h2>
+    <div class="mvp-grid">
+      <div class="mvp-card">
+        <div class="mvp-num">01</div>
+        <h3>Activity Tracker</h3>
+        <p>Track which app / how long — lightweight background agent monitors your real workflow.</p>
+        <div class="mvp-status done">✅ Built</div>
+      </div>
+      <div class="mvp-card">
+        <div class="mvp-num">02</div>
+        <h3>Claude API Integration</h3>
+        <p>Send activity log → Claude analyzes patterns → returns insights and next-task suggestions.</p>
+        <div class="mvp-status done">✅ Built</div>
+      </div>
+      <div class="mvp-card">
+        <div class="mvp-num">03</div>
+        <h3>Smart Dashboard</h3>
+        <p>Show today's productivity score + workflow insights in real time with beautiful visualizations.</p>
+        <div class="mvp-status done">✅ Built</div>
+      </div>
+      <div class="mvp-card">
+        <div class="mvp-num">04</div>
+        <h3>One Live Automation</h3>
+        <p>Auto-draft daily standup from your Git commit history. Demo it live during the pitch.</p>
+        <div class="mvp-status done">✅ Built</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY WE WIN -->
+<section class="section section-dark" id="win">
+  <div class="container">
+    <div class="section-label light">Why We Win</div>
+    <h2 class="section-title light">Built to <span class="gradient-text">impress judges</span> and real users.</h2>
+    <div class="win-grid">
+      <div class="win-card">
+        <div class="win-icon">💥</div>
+        <h3>Real pain point</h3>
+        <p>Context switching kills 40% of productivity — every knowledge worker feels this viscerally.</p>
+      </div>
+      <div class="win-card">
+        <div class="win-icon">🤖</div>
+        <h3>AI is the core</h3>
+        <p>Not a feature bolted on — the entire product IS the AI learning engine.</p>
+      </div>
+      <div class="win-card">
+        <div class="win-icon">🔒</div>
+        <h3>Privacy-first</h3>
+        <p>Local processing is a major differentiator in a data-sensitive world.</p>
+      </div>
+      <div class="win-card">
+        <div class="win-icon">🎯</div>
+        <h3>Live demo ready</h3>
+        <p>Show it working on YOUR screen during the pitch — instant wow factor for judges.</p>
+      </div>
+      <div class="win-card">
+        <div class="win-icon">📈</div>
+        <h3>Scalable path</h3>
+        <p>Personal → Team → Enterprise SaaS — clear monetization trajectory.</p>
+      </div>
+      <div class="win-card">
+        <div class="win-icon">✨</div>
+        <h3>Unique concept</h3>
+        <p>No direct competitor combines all three: observe + learn + automate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CTA -->
+<section class="section cta-section">
+  <div class="container text-center">
+    <h2 class="cta-title">The future of work isn't about<br/>working harder.</h2>
+    <p class="cta-sub">It's about working with an AI that <strong>understands YOU.</strong></p>
+    <div class="cta-tagline">FlowMind AI — Be the first to think less, do more.</div>
+    <a href="#demo" class="btn btn-primary btn-large">Try the Demo</a>
+    <div class="footer-meta">
+      Built for OSC Build Hackathon 2026 · Theme: Future of Productivity<br/>
+      <a href="https://github.com/flowmind-ai" target="_blank">github.com/flowmind-ai</a> · flowmind.ai
+    </div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
